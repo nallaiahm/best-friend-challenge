@@ -1,0 +1,12 @@
+.join-quiz-page {
+  padding-top: 40px;
+  max-width: 480px;
+}
+
+.room-code-input {
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-weight: 700;
+  text-align: center;
+  font-size: 20px;
+}

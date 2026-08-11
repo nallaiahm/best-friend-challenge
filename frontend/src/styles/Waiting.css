@@ -1,0 +1,39 @@
+.waiting-page {
+  padding-top: 48px;
+  max-width: 520px;
+}
+
+.waiting-card {
+  padding: 40px 28px;
+}
+
+.waiting-emoji {
+  font-size: 48px;
+  margin-bottom: 8px;
+}
+
+.room-code-display {
+  font-size: 40px;
+  font-weight: 800;
+  letter-spacing: 10px;
+  color: var(--color-primary-dark);
+  background: rgba(108, 99, 255, 0.08);
+  border: 2px dashed var(--color-primary-light);
+  border-radius: var(--radius-md);
+  padding: 18px 10px;
+  margin: 20px 0;
+}
+
+.waiting-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.waiting-meta {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  margin-bottom: 0;
+}

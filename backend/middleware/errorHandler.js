@@ -1,0 +1,29 @@
+function asyncHandler(fn) {
+  return function wrapped(req, res, next) {
+    Promise.resolve(fn(req, res, next)).catch(next);
+  };
+}
+
+function notFoundHandler(req, res, next) {
+  res.status(404).json({
+    success: false,
+    message: `Route not found: ${req.method} ${req.originalUrl}`,
+  });
+}
+
+function errorHandler(err, req, res, next) {
+  console.error('[Server Error]', err.message);
+
+  const statusCode = err.statusCode && Number.isInteger(err.statusCode) ? err.statusCode : 500;
+
+  res.status(statusCode).json({
+    success: false,
+    message: err.message || 'An unexpected server error occurred.',
+  });
+}
+
+module.exports = {
+  asyncHandler,
+  notFoundHandler,
+  errorHandler,
+};

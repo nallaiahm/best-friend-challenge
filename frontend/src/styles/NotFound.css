@@ -1,0 +1,18 @@
+.not-found-page {
+  padding-top: 80px;
+  max-width: 480px;
+}
+
+.not-found-emoji {
+  font-size: 50px;
+  margin-bottom: 8px;
+}
+
+.not-found-code {
+  font-size: 64px;
+  margin-bottom: 4px;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

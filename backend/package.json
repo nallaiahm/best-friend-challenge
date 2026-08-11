@@ -1,0 +1,28 @@
+{
+  "name": "best-friend-challenge-backend",
+  "version": "1.0.0",
+  "description": "Backend API server for the Best Friend Challenge quiz application",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "quiz",
+    "express",
+    "best-friend-challenge"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
